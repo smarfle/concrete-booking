@@ -11,8 +11,8 @@ use Concrete\Core\Entity\Site\Site;
 defined('C5_EXECUTE') or die('Access Denied.');
 
 /**
- * The settings of one site, kept in Concrete's database configuration. Concrete removes them when the package is
- * uninstalled.
+ * The settings of one site, kept in Concrete's database configuration. The package controller removes them when the
+ * package is uninstalled.
  */
 class Settings
 {
