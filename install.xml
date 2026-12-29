@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<concrete5-cif version="1.0">
+    <blocktypes>
+        <blocktype handle="smarfle_booking_form" package="smarfle_booking"/>
+        <blocktype handle="smarfle_booking_button" package="smarfle_booking"/>
+    </blocktypes>
+    <singlepages>
+        <page name="Smarfle Booking" path="/dashboard/system/smarfle_booking" filename="/dashboard/system/smarfle_booking.php" pagetype="" description="" package="smarfle_booking">
+            <attributes>
+                <attributekey handle="meta_keywords">
+                    <value>booking, appointments, schedule, booking form, book now button</value>
+                </attributekey>
+            </attributes>
+        </page>
+    </singlepages>
+</concrete5-cif>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schema xmlns="http://www.concrete5.org/doctrine-xml/0.5"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.concrete5.org/doctrine-xml/0.5 https://concretecms.github.io/doctrine-xml/doctrine-xml-0.5.xsd">
+    <table name="btSmarfleBookingForm">
+        <field name="bID" type="integer">
+            <unsigned/>
+            <key/>
+        </field>
+        <field name="service" type="string" size="36" comment="The ID of the service the form starts with (empty: visitors choose)">
+            <default value=""/>
+            <notnull/>
+        </field>
+        <field name="thankYouPageID" type="integer" comment="The ID of the page shown after a booking (0: the one from the settings)">
+            <unsigned/>
+            <default value="0"/>
+            <notnull/>
+        </field>
+        <field name="formTitle" type="string" size="255" comment="The title of the form for screen readers (empty: a standard title)">
+            <default value=""/>
+            <notnull/>
+        </field>
+    </table>
+</schema>
